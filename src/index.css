@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-izzi: #e3405b;
+  --color-izzi-hover: #c8324b;
+  --color-izzi-text: #333333;
+  --color-izzi-background: #f9f9f9;
+}
